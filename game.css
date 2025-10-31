@@ -1,0 +1,22 @@
+.box {
+    height: 200px;
+    width: 200px;
+    font-size: 55px;
+    color: red;
+    background-color: lightcyan;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.main {
+    display: grid;
+    grid-gap: 8px;
+    grid-template-columns: 200px 200px 200px;
+    height: 600px;
+    width: 600px;
+    margin-top: 100px;
+    margin-left: 300px;
+}
